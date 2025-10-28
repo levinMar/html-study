@@ -1,0 +1,11 @@
+<html>
+<head>
+	<title>Insert images in a webpage</title>
+</head>
+<body>
+	<h1>Image Gallery</h1>
+	<img src="nms.webp" width="500">
+	<img src="kart.webp" height="300" title="The game Of My Life">
+	<img src="bluesky.webp" alt="game">
+</body>
+</html>

@@ -1,0 +1,22 @@
+<html>
+<head>
+	<title>tables in a webpage</title>
+</head>
+<body
+	<style>
+	table.mytable{
+	background-color: black;
+	color: white;
+	}
+
+</style>
+<h1>students list</h1>
+<table class="mytable" border="1" cellpadding="10" cellspacing="0" width="500" height="200px">
+<t head>
+	<tr class="top">
+		<th> Name </th>
+		<th> Reg no </th>
+		<th> Class </th>
+		<th> Stream </th>
+</tr>
+</head>
